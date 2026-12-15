@@ -58,13 +58,13 @@ export async function feed(context: APIContext, lang: Lang) {
         // Trailing slash: Cloudflare Pages 308-redirects the bare form, and a
         // feed reader that follows the redirect would record a different id.
         link,
-        customData: '<dc:creator>Diego Said</dc:creator>',
+        customData: '<dc:creator>Diego A</dc:creator>',
       };
     }),
   );
 
   return rss({
-    title: `Diego Said — ${t.writing}`,
+    title: `Diego A — ${t.writing}`,
     description: t.writingDescription,
     site: blog,
     xmlns: {
@@ -76,7 +76,7 @@ export async function feed(context: APIContext, lang: Lang) {
       `<language>${FEED_LANGUAGE[lang]}</language>`,
       `<atom:link href="${self}" rel="self" type="application/rss+xml"/>`,
       `<lastBuildDate>${newest.toUTCString()}</lastBuildDate>`,
-      `<image><url>${SITE}/apple-touch-icon.png</url><title>Diego Said — ${t.writing}</title><link>${blog}</link></image>`,
+      `<image><url>${SITE}/apple-touch-icon.png</url><title>Diego A — ${t.writing}</title><link>${blog}</link></image>`,
     ].join(''),
   });
 }

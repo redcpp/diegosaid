@@ -38,9 +38,8 @@ const mono = readFileSync(join(fontDir, 'IBMPlexMono-Regular.ttf'));
 const SERIF = 'Source Serif 4';
 const MONO = 'IBM Plex Mono';
 const SITE = 'diegosaid.com';
-/** The brand. The full name is for the CV card, where it is the subject. */
-const AUTHOR = 'Diego Said';
-const FULL_NAME = 'Diego Said Anaya Mancilla';
+/** The brand. */
+const AUTHOR = 'Diego A';
 
 interface Card {
   title: string;
@@ -91,7 +90,7 @@ async function cardsFor(lang: Lang): Promise<Array<{ route: string; card: Card }
     },
     {
       route: ogRoute('cv', lang),
-      card: { ...CV_CARD[lang], title: FULL_NAME, byline: AUTHOR },
+      card: { ...CV_CARD[lang], title: AUTHOR },
     },
     {
       route: ogRoute('blog', lang),

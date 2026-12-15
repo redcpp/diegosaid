@@ -6,7 +6,7 @@
  * ends, and the date tells the reader how fresh it is. Update both together.
  */
 
-import { TOPTAL, type Lang } from '@/i18n';
+import type { Lang } from '@/i18n';
 import { IRONMAN, LEETCODE } from '@/i18n/cv';
 
 const DOI = 'https://doi.org/10.1093/bioinformatics/btz458';
@@ -28,7 +28,7 @@ interface Home {
   /** One paragraph on the past, ending in a link to the CV. */
   work: string;
   workLink: string;
-  contactLabels: { email: string; phone: string };
+  contactLabels: { email: string };
   /** The line under the contact details. The Toptal badge sits beside them. */
   contractor: string;
 }
@@ -36,21 +36,21 @@ interface Home {
 export const HOME: Record<Lang, Home> = {
   es: {
     meta: {
-      title: 'Diego Said — Ingeniero de software y empresario',
+      title: 'Diego A — Ingeniero de software y empresario',
       description:
-        'Ingeniero de software y empresario en Vallarta, México. Escribo sobre lo que aprendo construyendo sistemas, dirigiendo empresas y entrenando para competir.',
+        'Ingeniero de software y empresario en México. Escribo sobre lo que aprendo construyendo sistemas, dirigiendo empresas y entrenando para competir.',
     },
     tagline:
       'Ingeniero de software y empresario. Escribo sobre lo que aprendo construyendo sistemas, dirigiendo empresas y entrenando para competir.',
     credentials: [
       { label: 'Oracle Cloud', href: '/cv/' },
       { label: 'Publicado en Bioinformatics (Oxford)', href: DOI },
-      { label: 'Toptal, 3% superior', href: TOPTAL },
+      { label: 'Toptal, 3% superior', href: '/cv/' },
       { label: 'LeetCode: rating 1,733, 12% superior', href: LEETCODE },
       { label: 'Finalista regional ACM-ICPC', href: '/cv/' },
       { label: 'Dos veces finisher de Ironman 70.3', href: IRONMAN },
     ],
-    location: 'Vallarta, México (UTC−6)',
+    location: 'México (UTC−6)',
     headings: { now: 'Ahora', work: 'Trayectoria' },
     nowUpdated: 'octubre 2026',
     now: [
@@ -62,26 +62,26 @@ export const HOME: Record<Lang, Home> = {
     ],
     work: 'Antes construí pipelines en Oracle Cloud, fui contratista de plataformas de salud para equipos de Estados Unidos, desarrollador core de una stablecoin en Algorand y coautor de un artículo en Bioinformatics.',
     workLink: 'El detalle está en el CV →',
-    contactLabels: { email: 'Correo', phone: 'Teléfono' },
+    contactLabels: { email: 'Correo' },
     contractor: 'Para proyectos como contratista independiente, escríbeme directamente.',
   },
   en: {
     meta: {
-      title: 'Diego Said — Software engineer and business owner',
+      title: 'Diego A — Software engineer and business owner',
       description:
-        'Software engineer and business owner in Vallarta, Mexico. I write about what I learn building systems, running companies, and training to race.',
+        'Software engineer and business owner in Mexico. I write about what I learn building systems, running companies, and training to race.',
     },
     tagline:
       'Software engineer and business owner. I write about what I learn building systems, running companies, and training to race.',
     credentials: [
       { label: 'Oracle Cloud', href: '/cv/' },
       { label: 'Published in Bioinformatics (Oxford)', href: DOI },
-      { label: 'Toptal, top 3%', href: TOPTAL },
+      { label: 'Toptal, top 3%', href: '/cv/' },
       { label: 'LeetCode: 1,733 rating, top 12%', href: LEETCODE },
       { label: 'ACM-ICPC regional finalist', href: '/cv/' },
       { label: 'Two-time Ironman 70.3 finisher', href: IRONMAN },
     ],
-    location: 'Vallarta, Mexico (UTC−6)',
+    location: 'Mexico (UTC−6)',
     headings: { now: 'Now', work: 'Background' },
     nowUpdated: 'October 2026',
     now: [
@@ -93,7 +93,7 @@ export const HOME: Record<Lang, Home> = {
     ],
     work: 'Before this I built pipelines at Oracle Cloud, contracted on healthcare platforms for US teams, was a core developer of a stablecoin on Algorand, and co-authored a paper in Bioinformatics.',
     workLink: 'The details are in the CV →',
-    contactLabels: { email: 'Email', phone: 'Phone' },
+    contactLabels: { email: 'Email' },
     contractor: 'For independent contract work, write to me directly.',
   },
 };

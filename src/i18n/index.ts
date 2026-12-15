@@ -53,9 +53,6 @@ export const SOCIAL: { name: string; url: string | null }[] = [
 ];
 
 export const EMAIL = 'contacto@diegosaid.com';
-/** The US number. The Mexican one stays off the site. */
-export const PHONE = '+1 720 331 5493';
-export const TOPTAL = 'https://www.toptal.com/developers/resume/diego-said-anaya-mancilla#xnDmEW';
 
 /** Strings for the site chrome. Page content lives with its page. */
 const EN = {
@@ -86,7 +83,7 @@ const EN = {
   next: 'Next →',
   subscribeVia: 'Follow the new essays by',
   subscribeOr: ', or write to me at',
-  bio: 'Software engineer and business owner in Vallarta, Mexico. I write about what I learn building systems, running companies, and training to race.',
+  bio: 'Software engineer and business owner in Mexico. I write about what I learn building systems, running companies, and training to race.',
   rss: 'RSS',
   markdown: 'Markdown version',
 };
@@ -122,7 +119,7 @@ export const UI: Record<Lang, Record<keyof typeof EN, string>> = {
     next: 'Siguiente →',
     subscribeVia: 'Sigue los ensayos nuevos por',
     subscribeOr: ', o escríbeme a',
-    bio: 'Ingeniero de software y empresario en Vallarta, México. Escribo sobre lo que aprendo construyendo sistemas, dirigiendo empresas y entrenando para competir.',
+    bio: 'Ingeniero de software y empresario en México. Escribo sobre lo que aprendo construyendo sistemas, dirigiendo empresas y entrenando para competir.',
     rss: 'RSS',
     markdown: 'Versión en Markdown',
   },

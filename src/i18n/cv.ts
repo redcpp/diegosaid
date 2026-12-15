@@ -78,23 +78,23 @@ const PUBLICATIONS = [
   {
     ref: '[1]',
     citation:
-      'D.S. Anaya Mancilla et al. "VCF/Plotein: visualization and prioritization of genomic variants from human exome sequencing projects." <em>Bioinformatics</em>, Oxford Academic, 2019.',
+      'Diego A et al. "VCF/Plotein: visualization and prioritization of genomic variants from human exome sequencing projects." <em>Bioinformatics</em>, Oxford Academic, 2019.',
     href: 'https://doi.org/10.1093/bioinformatics/btz458',
   },
   {
     ref: '[2]',
     citation:
-      'D.S. Anaya Mancilla et al. "ADR-47: The Case Against PACT xUSD Launch." xBacked DAO, 2022.',
+      'Diego A et al. "ADR-47: The Case Against PACT xUSD Launch." xBacked DAO, 2022.',
     href: '/blog/adr47/',
   },
   {
     ref: '[3]',
-    citation: 'D.S. Anaya Mancilla et al. "ADR-46: Vault Looping." xBacked DAO, 2022.',
+    citation: 'Diego A et al. "ADR-46: Vault Looping." xBacked DAO, 2022.',
     href: '/blog/adr46/',
   },
   {
     ref: '[4]',
-    citation: 'D.S. Anaya Mancilla et al. "xBacked Litepaper v2.0." xBacked DAO, 2022.',
+    citation: 'Diego A et al. "xBacked Litepaper v2.0." xBacked DAO, 2022.',
     href: '/blog/xbacked-litepaper/',
   },
 ];
@@ -102,9 +102,9 @@ const PUBLICATIONS = [
 export const CV: Record<Lang, CV> = {
   en: {
     meta: {
-      title: 'CV — Diego Said Anaya Mancilla',
+      title: 'CV — Diego A',
       description:
-        'CV of Diego Said Anaya Mancilla: software engineer and business owner. Experience, open source, publications, education and skills.',
+        'CV of Diego A: software engineer and business owner. Experience, open source, publications, education and skills.',
     },
     role: 'Software engineer and business owner',
     headings: {
@@ -257,9 +257,9 @@ export const CV: Record<Lang, CV> = {
 
   es: {
     meta: {
-      title: 'CV — Diego Said Anaya Mancilla',
+      title: 'CV — Diego A',
       description:
-        'CV de Diego Said Anaya Mancilla: ingeniero de software y empresario. Experiencia, código abierto, publicaciones, formación y competencias.',
+        'CV de Diego A: ingeniero de software y empresario. Experiencia, código abierto, publicaciones, formación y competencias.',
     },
     role: 'Ingeniero de software y empresario',
     headings: {

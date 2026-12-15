@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { EMAIL, getPosts, LANGS, postPath, PROFILES, TOPTAL, type Lang } from '@/i18n';
+import { EMAIL, getPosts, LANGS, postPath, PROFILES, type Lang } from '@/i18n';
 import { IRONMAN } from '@/i18n/cv';
 import { HOME } from '@/i18n/home';
 
@@ -22,9 +22,9 @@ const SECTION: Record<Lang, string> = {
 export const GET: APIRoute = async () => {
   const { tagline, now } = HOME.es;
   const lines = [
-    '# Diego Said',
+    '# Diego A',
     '',
-    `> ${HOME.en.tagline} Diego Said Anaya Mancilla, Vallarta, Mexico. The site is in Spanish first, with every page translated to English under /en/.`,
+    `> ${HOME.en.tagline} Diego A, Mexico. The site is in Spanish first, with every page translated to English under /en/.`,
     '',
     tagline,
     '',
@@ -54,7 +54,6 @@ export const GET: APIRoute = async () => {
     '',
     `- Email: ${EMAIL}`,
     ...PROFILES.map(({ name, url }) => `- ${name}: ${url}`),
-    `- Toptal: ${TOPTAL.split('#')[0]}`,
     `- Ironman 70.3 results: ${IRONMAN}`,
     '- Available for projects as an independent contractor.',
     '',

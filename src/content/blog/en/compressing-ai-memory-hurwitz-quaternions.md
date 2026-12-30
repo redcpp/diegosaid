@@ -78,7 +78,11 @@ I measured English perplexity on `WikiText-2` (how confused the model gets predi
 
 The waterfall came out clear. On long-context passkey retrieval, simple group quantizers failed all 60 trials and KIVI hit half (30/60). Adding centering and 1D Hadamard rotation climbed to 41/60 (68.3%). Swapping only the 1D step for the pure algebraic 4D Hurwitz lattice, with zero training, jumped to 49/60 (81.7%), including 15 of 15 on `Qwen2.5-1.5B` and 15 of 15 on `Qwen2.5-3B`. The version refined on synthetic Gaussian noise reached 50/60 (83.3%).
 
+![Long-context exact passkey retrieval across 4 models (1K to 4K tokens) at exact 2.500 bits per element](/img/hurwitz-kv/retrieval-en.png)
+
 On `Qwen2.5-3B`, perplexity degradation on compressed chunks was +0.60 versus +1.61 for KIVI (2.70x less loss) and 32% lower than the 1D Hadamard control (+0.88). On KL divergence against `FP16`, pure Hurwitz-4D beat both controls on all four models. And on `SmolLM2-1.7B`, whose 4,096-token cache shrank physically from 805.3 MB to 125.8 MB, even the zero-residual per-token variant hit 15 out of 15 passkeys.
+
+![WikiText-2 perplexity degradation and KL divergence at exact 2.500 bits comparing KIVI, Hadamard-1D, and Hurwitz-4D](/img/hurwitz-kv/ppl-ablation-en.png)
 
 ## What the audit found and what is missing
 

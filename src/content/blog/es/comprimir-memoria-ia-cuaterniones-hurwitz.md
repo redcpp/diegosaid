@@ -75,7 +75,11 @@ Evalué perplejidad en inglés sobre `WikiText-2` (qué tan confundido queda el 
 
 La escalera salió clara. En recuperación de claves, los cuantizadores simples por grupo fallaron los 60 intentos y KIVI acertó la mitad (30/60). Sumar centrado y rotación de Hadamard en 1D subió el acierto a 41/60 (68.3%). Cambiar únicamente el paso 1D por el retículo algebraico puro de Hurwitz en 4D, sin entrenamiento, saltó a 49/60 (81.7%), incluyendo 15 de 15 en `Qwen2.5-1.5B` y 15 de 15 en `Qwen2.5-3B`. La versión refinada sobre ruido gaussiano sintético llegó a 50/60 (83.3%).
 
+![Recuperación exacta de claves en contexto largo (1K a 4K tokens) en 4 modelos a exactamente 2.500 bits por número](/img/hurwitz-kv/retrieval-es.png)
+
 En `Qwen2.5-3B`, el aumento de perplejidad sobre los bloques comprimidos fue de +0.60 frente a +1.61 de KIVI (2.70 veces menos degradación) y 32% menor que el control Hadamard-1D (+0.88). En divergencia KL frente a `FP16`, Hurwitz-4D puro venció a ambos controles en los cuatro modelos. Y en `SmolLM2-1.7B`, cuya caché de 4,096 tokens bajó físicamente de 805.3 MB a 125.8 MB, incluso la variante por token sin ventana residual acertó 15 de 15 claves.
+
+![Degradación de perplejidad y divergencia KL en WikiText-2 a 2.500 bits comparando KIVI, Hadamard-1D y Hurwitz-4D](/img/hurwitz-kv/ppl-ablation-es.png)
 
 ## Qué encontró la auditoría y qué falta
 

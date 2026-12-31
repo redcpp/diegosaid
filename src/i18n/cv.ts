@@ -78,22 +78,34 @@ const PUBLICATIONS = [
   {
     ref: '[1]',
     citation:
-      'Diego A et al. "VCF/Plotein: visualization and prioritization of genomic variants from human exome sequencing projects." <em>Bioinformatics</em>, Oxford Academic, 2019.',
-    href: 'https://doi.org/10.1093/bioinformatics/btz458',
+      'Diego Said Anaya-Mancilla. "Hurwitz-4D Quaternion Lattice Physical KV-Cache Compression at Exact 2.500 Bits per Element." <em>Preprint</em>, Zenodo, Dec 2026.',
+    href: 'https://doi.org/10.5281/zenodo.25843964',
   },
   {
     ref: '[2]',
+    citation:
+      'Diego Said Anaya-Mancilla. "Audited Symbolic and Number-Theoretic Algorithms under the H₀ Completeness Hypothesis of constantterm/gln." <em>Preprint</em>, Zenodo, Dec 2026.',
+    href: 'https://doi.org/10.5281/zenodo.25843962',
+  },
+  {
+    ref: '[3]',
+    citation:
+      'R. Ossio, O. I. Garcia-Salinas, Diego Said Anaya-Mancilla et al. "VCF/Plotein: visualization and prioritization of genomic variants from human exome sequencing projects." <em>Bioinformatics</em>, Oxford Academic, 2019.',
+    href: 'https://doi.org/10.1093/bioinformatics/btz458',
+  },
+  {
+    ref: '[4]',
     citation:
       'Diego A et al. "ADR-47: The Case Against PACT xUSD Launch." xBacked DAO, 2022.',
     href: '/blog/adr47/',
   },
   {
-    ref: '[3]',
+    ref: '[5]',
     citation: 'Diego A et al. "ADR-46: Vault Looping." xBacked DAO, 2022.',
     href: '/blog/adr46/',
   },
   {
-    ref: '[4]',
+    ref: '[6]',
     citation: 'Diego A et al. "xBacked Litepaper v2.0." xBacked DAO, 2022.',
     href: '/blog/xbacked-litepaper/',
   },

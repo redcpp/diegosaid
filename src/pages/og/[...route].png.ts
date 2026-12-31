@@ -81,6 +81,19 @@ const CV_CARD: Record<Lang, Pick<Card, 'kicker' | 'subtitle'>> = {
   },
 };
 
+const PAPERS_CARD: Record<Lang, Pick<Card, 'kicker' | 'subtitle'>> = {
+  es: {
+    kicker: 'Publicaciones y preprints',
+    subtitle:
+      'Artículos revisados por pares (Bioinformatics, Oxford Academic) y preprints técnicos con código reproducible y DOI permanente.',
+  },
+  en: {
+    kicker: 'Publications & preprints',
+    subtitle:
+      'Peer-reviewed articles (Bioinformatics, Oxford Academic) and technical preprints with reproducible code and permanent DOIs.',
+  },
+};
+
 async function cardsFor(lang: Lang): Promise<Array<{ route: string; card: Card }>> {
   const posts = await getPosts(lang);
   return [
@@ -91,6 +104,10 @@ async function cardsFor(lang: Lang): Promise<Array<{ route: string; card: Card }
     {
       route: ogRoute('cv', lang),
       card: { ...CV_CARD[lang], title: AUTHOR },
+    },
+    {
+      route: ogRoute('papers', lang),
+      card: { ...PAPERS_CARD[lang], title: UI[lang].papers, byline: AUTHOR },
     },
     {
       route: ogRoute('blog', lang),

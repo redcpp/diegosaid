@@ -15,6 +15,7 @@ import {
   postPath,
   type Lang,
 } from '@/i18n';
+import { PAPERS } from '@/i18n/papers';
 
 const SITE = 'https://diegosaid.com';
 const PERSON_ID = `${SITE}/#person`;
@@ -96,5 +97,41 @@ export function blogPosting(post: CollectionEntry<'blog'>, image: string) {
       url: `${SITE}/`,
     },
     isPartOf: { '@id': WEBSITE_ID },
+  };
+}
+
+export function papersCollection(lang: Lang) {
+  const page = PAPERS[lang];
+  const url = `${SITE}${localizePath('/papers/', lang)}`;
+  const items = page.sections.flatMap((section) => section.papers);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: page.meta.title,
+    description: page.meta.description,
+    url,
+    inLanguage: lang,
+    isPartOf: { '@id': WEBSITE_ID },
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: items.map((paper, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        item: {
+          '@type': 'ScholarlyArticle',
+          name: paper.title,
+          author: paper.authors.map((author) => ({
+            '@type': 'Person',
+            name: author.name,
+            ...(author.self ? { '@id': PERSON_ID } : {}),
+          })),
+          identifier: `https://doi.org/${paper.doi}`,
+          sameAs: `https://doi.org/${paper.doi}`,
+          url: paper.links[0]?.href.startsWith('http')
+            ? paper.links[0].href
+            : `${SITE}${paper.links[0]?.href ?? ''}`,
+        },
+      })),
+    },
   };
 }

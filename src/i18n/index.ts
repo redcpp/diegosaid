@@ -57,6 +57,7 @@ export const EMAIL = 'contacto@diegosaid.com';
 /** Strings for the site chrome. Page content lives with its page. */
 const EN = {
   writing: 'Writing',
+  papers: 'Papers',
   contact: 'Contact',
   /** Fragment id of the contact block, so the URL reads in the page's language. */
   contactId: 'contact',
@@ -96,6 +97,7 @@ export const UI: Record<Lang, Record<keyof typeof EN, string>> = {
   en: EN,
   es: {
     writing: 'Escritos',
+    papers: 'Papers',
     contact: 'Contacto',
     contactId: 'contacto',
     cv: 'CV',

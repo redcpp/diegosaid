@@ -52,8 +52,8 @@ export const GET: APIRoute = async () => {
   lines.push(
     '## Preprints (PDF)',
     '',
-    `- [Hurwitz-4D Quaternion Lattice Physical KV-Cache Compression at Exact 2.500 Bits per Element](${SITE}/papers/hurwitz-4d-kv-cache-2026.pdf): unconditional zero-calibration 2.500 bpw (6.40x vs. FP16) KV-cache compression across four real LLMs.`,
-    `- [Audited Symbolic and Number-Theoretic Algorithms under the H0 Completeness Hypothesis of constantterm/gln](${SITE}/papers/sympy-h0-algorithms-2026.pdf): two-tier Grothendieck-Katz p-curvature oracle and (p-1)-factorization-free modular roots verified against SymPy 1.14.0.`,
+    `- [Hurwitz-4D Quaternion Lattice Physical KV-Cache Compression at Exact 2.500 Bits per Element](${SITE}/papers/hurwitz-4d-kv-cache-2026.pdf) (DOI: https://doi.org/10.5281/zenodo.25843964): unconditional zero-calibration 2.500 bpw (6.40x vs. FP16) KV-cache compression across four real LLMs.`,
+    `- [Audited Symbolic and Number-Theoretic Algorithms under the H0 Completeness Hypothesis of constantterm/gln](${SITE}/papers/sympy-h0-algorithms-2026.pdf) (DOI: https://doi.org/10.5281/zenodo.25843962): two-tier Grothendieck-Katz p-curvature oracle and (p-1)-factorization-free modular roots verified against SymPy 1.14.0.`,
     '',
     '## Contact',
     '',

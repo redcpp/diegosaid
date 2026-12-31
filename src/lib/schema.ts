@@ -125,8 +125,12 @@ export function papersCollection(lang: Lang) {
             name: author.name,
             ...(author.self ? { '@id': PERSON_ID } : {}),
           })),
-          identifier: `https://doi.org/${paper.doi}`,
-          sameAs: `https://doi.org/${paper.doi}`,
+          ...(paper.doi
+            ? {
+                identifier: `https://doi.org/${paper.doi}`,
+                sameAs: `https://doi.org/${paper.doi}`,
+              }
+            : {}),
           url: paper.links[0]?.href.startsWith('http')
             ? paper.links[0].href
             : `${SITE}${paper.links[0]?.href ?? ''}`,

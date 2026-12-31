@@ -4,7 +4,7 @@
  * stays green and neither language drifts from the other.
  *
  * Official published paper titles and author credits remain verbatim as
- * indexed by Crossref (Oxford Academic) and Zenodo.
+ * indexed by Crossref (Oxford Academic), Zenodo, and xBacked Protocol Research.
  */
 
 import type { Lang } from '@/i18n';
@@ -31,7 +31,8 @@ export interface PaperEntry {
   venue: string;
   date: string;
   pages?: string;
-  doi: string;
+  /** Optional permanent DOI (present for Zenodo preprints and peer-reviewed articles). */
+  doi?: string;
   summary: string;
   links: PaperLink[];
 }
@@ -47,14 +48,16 @@ export interface PapersPage {
   title: string;
   intro: string;
   sections: PaperSection[];
-  cvNotePrefix: string;
-  cvNoteLink: string;
-  cvNoteSuffix: string;
 }
 
-const HURWITZ_AUTHORS: PaperAuthor[] = [{ name: 'Diego Said Anaya-Mancilla', self: true }];
+const ACADEMIC_SELF: PaperAuthor[] = [{ name: 'Diego Said Anaya-Mancilla', self: true }];
 
-const SYMPY_AUTHORS: PaperAuthor[] = [{ name: 'Diego Said Anaya-Mancilla', self: true }];
+const XBACKED_SELF: PaperAuthor[] = [{ name: 'Diego Anaya', self: true }];
+
+const XBACKED_TEAM: PaperAuthor[] = [
+  { name: 'Diego Anaya', self: true },
+  { name: 'xBacked Protocol Team' },
+];
 
 // Exact author order indexed by Crossref for doi:10.1093/bioinformatics/btz458.
 const VCF_AUTHORS: PaperAuthor[] = [
@@ -72,11 +75,11 @@ export const PAPERS: Record<Lang, PapersPage> = {
     meta: {
       title: 'Papers — Diego A',
       description:
-        'Artículos revisados por pares y preprints técnicos con código reproducible, pruebas formales y DOI permanente.',
+        'Preprints técnicos, artículos revisados por pares y documentos de investigación de protocolo en industria con código y PDFs directos.',
     },
     title: 'Papers',
     intro:
-      'Artículos revisados por pares y preprints técnicos con código reproducible, pruebas formales y DOI permanente.',
+      'Preprints técnicos con DOI permanente, artículos revisados por pares y notas formales de investigación de protocolos en industria.',
     sections: [
       {
         id: 'preprints',
@@ -86,7 +89,7 @@ export const PAPERS: Record<Lang, PapersPage> = {
             ref: '[P1]',
             title:
               'Hurwitz-4D Quaternion Lattice Physical KV-Cache Compression at Exact 2.500 Bits per Element',
-            authors: HURWITZ_AUTHORS,
+            authors: ACADEMIC_SELF,
             role: 'Autor único',
             venue: 'Preprint · Zenodo',
             date: 'Dic 2026',
@@ -109,7 +112,7 @@ export const PAPERS: Record<Lang, PapersPage> = {
             ref: '[P2]',
             title:
               'Audited Symbolic and Number-Theoretic Algorithms under the H₀ Completeness Hypothesis of constantterm/gln',
-            authors: SYMPY_AUTHORS,
+            authors: ACADEMIC_SELF,
             role: 'Autor único',
             venue: 'Preprint · Zenodo',
             date: 'Dic 2026',
@@ -153,21 +156,69 @@ export const PAPERS: Record<Lang, PapersPage> = {
           },
         ],
       },
+      {
+        id: 'industry',
+        heading: 'Investigación de protocolo en industria (xBacked)',
+        papers: [
+          {
+            ref: '[T1]',
+            title: 'On LP-Backed Stablecoin Issuance: A Formal Case Against the Pact xUSD Launch',
+            authors: XBACKED_SELF,
+            role: 'Autor único',
+            venue: 'xBacked Protocol Research · ADR-47',
+            date: 'Feb 2022',
+            pages: '7 pp.',
+            summary:
+              'Análisis formal que demuestra tres resultados de imposibilidad sobre emitir stablecoins sin colateral en vault declarando tokens LP de un AMM de producto constante como respaldo: circularidad en único LP, extracción silenciosa de valor (1 − β)y a LPs externos y dilución del colateral libre, además de insolvencia estructural ante cualquier caída superior a 75% en el token socio. Detuvo el lanzamiento en los términos propuestos.',
+            links: [
+              { label: 'PDF', href: '/papers/xbacked-adr47-lp-backed-issuance.pdf', primary: true },
+              { label: 'Ensayo comentado', href: '/blog/adr47/' },
+              { label: 'Versión ingenieros', href: '/blog/adr47-for-engineers/' },
+            ],
+          },
+          {
+            ref: '[T2]',
+            title:
+              'Vault Looping: A Closed-Form Analysis of Recursive Leverage in Collateralized Stablecoin Protocols',
+            authors: XBACKED_SELF,
+            role: 'Autor único',
+            venue: 'xBacked Protocol Research · ADR-46',
+            date: '2022',
+            pages: '7 pp.',
+            summary:
+              'Derivación en forma cerrada del apalancamiento recursivo entre una stablecoin sobrecolateralizada (xUSD) y un mercado monetario externo (Folks Finance): el límite de colateral es una serie geométrica L∞ = cr / (cr − LTV), la exposición neta direccional permanece fija en C₀ (estrategia de carry, no de apalancamiento direccional) y el riesgo de liquidación bidireccional (8.33% a la baja, 6.25% al alza) se exporta sobre usuarios sin apalancamiento.',
+            links: [
+              { label: 'PDF', href: '/papers/xbacked-adr46-vault-looping.pdf', primary: true },
+              { label: 'Ensayo comentado', href: '/blog/adr46/' },
+            ],
+          },
+          {
+            ref: '[T3]',
+            title: 'xBacked Litepaper v2.0',
+            authors: XBACKED_TEAM,
+            role: 'Coautor',
+            venue: 'xBacked DAO · Algorand',
+            date: 'Mar 2022',
+            summary:
+              'Especificación de diseño de xUSD, stablecoin sobrecolateralizada en Algorand: arquitectura de vaults (110% liquidación en contrato, 120% colchón en interfaz), fórmula cerrada de liquidación parcial, piso de redención, estructura de comisiones y keepers financiados por pool de staking.',
+            links: [
+              { label: 'Ensayo comentado', href: '/blog/xbacked-litepaper/', primary: true },
+            ],
+          },
+        ],
+      },
     ],
-    cvNotePrefix: 'Los documentos de diseño técnico de industria (ADR-46, ADR-47 y xBacked Litepaper v2.0) están listados en el ',
-    cvNoteLink: 'CV',
-    cvNoteSuffix: '.',
   },
 
   en: {
     meta: {
       title: 'Papers — Diego A',
       description:
-        'Peer-reviewed articles and technical preprints with reproducible code, formal tests, and permanent DOIs.',
+        'Technical preprints, peer-reviewed articles, and industry protocol research papers with reproducible code and direct PDFs.',
     },
     title: 'Papers',
     intro:
-      'Peer-reviewed articles and technical preprints with reproducible code, formal tests, and permanent DOIs.',
+      'Technical preprints with permanent DOIs, peer-reviewed articles, and formal industry protocol research notes.',
     sections: [
       {
         id: 'preprints',
@@ -177,7 +228,7 @@ export const PAPERS: Record<Lang, PapersPage> = {
             ref: '[P1]',
             title:
               'Hurwitz-4D Quaternion Lattice Physical KV-Cache Compression at Exact 2.500 Bits per Element',
-            authors: HURWITZ_AUTHORS,
+            authors: ACADEMIC_SELF,
             role: 'Sole author',
             venue: 'Preprint · Zenodo',
             date: 'Dec 2026',
@@ -200,7 +251,7 @@ export const PAPERS: Record<Lang, PapersPage> = {
             ref: '[P2]',
             title:
               'Audited Symbolic and Number-Theoretic Algorithms under the H₀ Completeness Hypothesis of constantterm/gln',
-            authors: SYMPY_AUTHORS,
+            authors: ACADEMIC_SELF,
             role: 'Sole author',
             venue: 'Preprint · Zenodo',
             date: 'Dec 2026',
@@ -244,9 +295,57 @@ export const PAPERS: Record<Lang, PapersPage> = {
           },
         ],
       },
+      {
+        id: 'industry',
+        heading: 'Industry protocol research (xBacked)',
+        papers: [
+          {
+            ref: '[T1]',
+            title: 'On LP-Backed Stablecoin Issuance: A Formal Case Against the Pact xUSD Launch',
+            authors: XBACKED_SELF,
+            role: 'Sole author',
+            venue: 'xBacked Protocol Research · ADR-47',
+            date: 'Feb 2022',
+            pages: '7 pp.',
+            summary:
+              'Formal analysis proving three impossibility results against minting stablecoins without vault collateral and designating constant-product AMM LP tokens as backing: sole-LP circularity, non-consensual (1 − β)y value extraction from external LPs, and free-float dilution, plus structural insolvency beyond any 75% partner-token drawdown. Stopped the launch as proposed.',
+            links: [
+              { label: 'PDF', href: '/papers/xbacked-adr47-lp-backed-issuance.pdf', primary: true },
+              { label: 'Annotated essay', href: '/en/blog/adr47/' },
+              { label: 'For engineers', href: '/en/blog/adr47-for-engineers/' },
+            ],
+          },
+          {
+            ref: '[T2]',
+            title:
+              'Vault Looping: A Closed-Form Analysis of Recursive Leverage in Collateralized Stablecoin Protocols',
+            authors: XBACKED_SELF,
+            role: 'Sole author',
+            venue: 'xBacked Protocol Research · ADR-46',
+            date: '2022',
+            pages: '7 pp.',
+            summary:
+              'Closed-form derivation of recursive mint-and-borrow leverage composing an overcollateralized stablecoin (xUSD) with an external money market (Folks Finance): limiting vault leverage follows a geometric series L∞ = cr / (cr − LTV), net dollar collateral exposure remains fixed at C₀ (a carry trade rather than directional leverage), and bidirectional liquidation risk (8.33% downside, 6.25% upside) is exported onto unlevered users.',
+            links: [
+              { label: 'PDF', href: '/papers/xbacked-adr46-vault-looping.pdf', primary: true },
+              { label: 'Annotated essay', href: '/en/blog/adr46/' },
+            ],
+          },
+          {
+            ref: '[T3]',
+            title: 'xBacked Litepaper v2.0',
+            authors: XBACKED_TEAM,
+            role: 'Co-author',
+            venue: 'xBacked DAO · Algorand',
+            date: 'Mar 2022',
+            summary:
+              'Protocol design specification for xUSD, an overcollateralized stablecoin on Algorand: vault architecture (110% contract liquidation line, 120% interface buffer), closed-form partial liquidation sizing, redemption floor, fee split, and staking-pool-funded keepers.',
+            links: [
+              { label: 'Annotated essay', href: '/en/blog/xbacked-litepaper/', primary: true },
+            ],
+          },
+        ],
+      },
     ],
-    cvNotePrefix: 'Industry technical design documents (ADR-46, ADR-47, and xBacked Litepaper v2.0) are listed on the ',
-    cvNoteLink: 'CV',
-    cvNoteSuffix: '.',
   },
 };

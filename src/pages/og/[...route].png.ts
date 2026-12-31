@@ -85,12 +85,12 @@ const PAPERS_CARD: Record<Lang, Pick<Card, 'kicker' | 'subtitle'>> = {
   es: {
     kicker: 'Publicaciones y preprints',
     subtitle:
-      'Artículos revisados por pares (Bioinformatics, Oxford Academic) y preprints técnicos con código reproducible y DOI permanente.',
+      'Preprints técnicos con DOI, artículos revisados por pares (Bioinformatics) e investigación de protocolos en industria (xBacked).',
   },
   en: {
     kicker: 'Publications & preprints',
     subtitle:
-      'Peer-reviewed articles (Bioinformatics, Oxford Academic) and technical preprints with reproducible code and permanent DOIs.',
+      'Technical preprints with DOIs, peer-reviewed articles (Bioinformatics), and industry protocol research (xBacked).',
   },
 };
 

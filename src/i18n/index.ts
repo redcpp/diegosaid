@@ -63,7 +63,7 @@ const EN = {
   contactId: 'contact',
   cv: 'CV',
   writingDescription:
-    'Essays on what I learn building software, running companies, and training to race.',
+    'Essays on what I learn building AI systems, running companies, doing research, and training.',
   allArticles: '← All articles',
   featured: 'Featured',
   allWriting: 'All writing',
@@ -84,7 +84,7 @@ const EN = {
   next: 'Next →',
   subscribeVia: 'Follow the new essays by',
   subscribeOr: ', or write to me at',
-  bio: 'Software engineer and business owner in Mexico. I write about what I learn building systems, running companies, and training to race.',
+  bio: 'I build AI systems and custom software inside businesses in Mexico. Co-founder of Mundo Cognitivo, CTO of CAM Grupo, and VP of AI at CANACO Vallarta.',
   rss: 'RSS',
   markdown: 'Markdown version',
 };
@@ -102,7 +102,7 @@ export const UI: Record<Lang, Record<keyof typeof EN, string>> = {
     contactId: 'contacto',
     cv: 'CV',
     writingDescription:
-      'Ensayos sobre lo que aprendo construyendo software, dirigiendo empresas y entrenando para competir.',
+      'Ensayos sobre lo que aprendo construyendo sistemas de IA, operando empresas, investigando y entrenando.',
     allArticles: '← Todos los artículos',
     featured: 'Destacado',
     allWriting: 'Todos los escritos',
@@ -121,7 +121,7 @@ export const UI: Record<Lang, Record<keyof typeof EN, string>> = {
     next: 'Siguiente →',
     subscribeVia: 'Sigue los ensayos nuevos por',
     subscribeOr: ', o escríbeme a',
-    bio: 'Ingeniero de software y empresario en México. Escribo sobre lo que aprendo construyendo sistemas, dirigiendo empresas y entrenando para competir.',
+    bio: 'Construyo sistemas de inteligencia artificial y software dentro de negocios en México. Cofundador de Mundo Cognitivo, CTO de CAM Grupo y VP de IA en CANACO Vallarta.',
     rss: 'RSS',
     markdown: 'Versión en Markdown',
   },

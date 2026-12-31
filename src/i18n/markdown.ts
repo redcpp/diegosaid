@@ -30,7 +30,7 @@ export function postMarkdown(post: CollectionEntry<'blog'>): string {
   const { title, subtitle, date, origin } = post.data;
   const lang = postLang(post);
   const meta = [
-    'Diego A',
+    'Diego Anaya',
     date.toISOString().slice(0, 10),
     `${SITE}${postPath(post)}`,
   ].join(' · ');

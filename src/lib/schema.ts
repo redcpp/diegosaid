@@ -26,15 +26,32 @@ export function person() {
     '@context': 'https://schema.org',
     '@type': 'Person',
     '@id': PERSON_ID,
-    name: 'Diego A',
-    jobTitle: 'Software Engineer',
+    name: 'Diego Anaya',
+    jobTitle: 'AI Systems & Software Engineer',
     email: `mailto:${EMAIL}`,
     url: `${SITE}/`,
     sameAs: PROFILES.map((profile) => profile.url),
-    worksFor: {
+    worksFor: [
+      {
+        '@type': 'Organization',
+        name: 'Mundo Cognitivo',
+        url: 'https://mundocognitivo.com',
+      },
+      {
+        '@type': 'Organization',
+        name: 'CAM Grupo',
+        url: 'https://www.camgrupo.com',
+      },
+      {
+        '@type': 'Organization',
+        name: 'Century 21 CAM Grupo',
+        url: 'https://www.camgrupo.com',
+      },
+    ],
+    memberOf: {
       '@type': 'Organization',
-      name: 'Century 21 CAM Grupo',
-      url: 'https://www.camgrupo.com',
+      name: 'CANACO SERVYTUR Puerto Vallarta',
+      url: 'https://canacopv.org',
     },
     alumniOf: [
       {
@@ -54,12 +71,16 @@ export function person() {
       },
     ],
     knowsAbout: [
+      'Artificial Intelligence Systems',
+      'AI Agents',
       'Software Engineering',
-      'Data Pipelines',
+      'Business Process Automation',
+      'Local LLM Inference',
       'Cloud Infrastructure',
-      'LLM Integration',
-      'DeFi Protocol Design',
+      'Data Pipelines',
       'Real Estate Technology',
+      'KV-Cache Compression',
+      'Symbolic Algorithms',
     ],
   };
 }
@@ -69,7 +90,7 @@ export function website(lang: Lang) {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     '@id': WEBSITE_ID,
-    name: 'Diego A',
+    name: 'Diego Anaya',
     url: `${SITE}${localizePath('/', lang)}`,
     inLanguage: ['es', 'en'],
     author: { '@id': PERSON_ID },
@@ -93,7 +114,7 @@ export function blogPosting(post: CollectionEntry<'blog'>, image: string) {
     author: {
       '@type': 'Person',
       '@id': PERSON_ID,
-      name: 'Diego A',
+      name: 'Diego Anaya',
       url: `${SITE}/`,
     },
     isPartOf: { '@id': WEBSITE_ID },

@@ -124,4 +124,4 @@ Consultadas el 29 de diciembre de 2026.
 - Zirui Liu y otros, [KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache](https://arxiv.org/abs/2402.02750), ICML 2024.
 - Qwen Team, [Qwen2.5 Technical Report](https://arxiv.org/abs/2412.15115), arXiv, diciembre de 2024.
 - Loubna Ben Allal y otros, [SmolLM2: When Smol Goes Big](https://arxiv.org/abs/2502.02737), Hugging Face, febrero de 2025.
-- Diego A, [hurwitz-kv-chargedbits](https://github.com/redcpp/hurwitz-kv-chargedbits) (código reproducible, 167 pruebas y auditoría adversaria), [espacio interactivo en Hugging Face](https://huggingface.co/spaces/redcpp/hurwitz-kv-chargedbits) y [preprint técnico en PDF](/papers/hurwitz-4d-kv-cache-2026.pdf), diciembre de 2026.
+- Diego Anaya, [hurwitz-kv-chargedbits](https://github.com/redcpp/hurwitz-kv-chargedbits) (código reproducible, 167 pruebas y auditoría adversaria), [espacio interactivo en Hugging Face](https://huggingface.co/spaces/redcpp/hurwitz-kv-chargedbits) y [preprint técnico en PDF](/papers/hurwitz-4d-kv-cache-2026.pdf), diciembre de 2026.

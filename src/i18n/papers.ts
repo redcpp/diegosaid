@@ -73,7 +73,7 @@ const VCF_AUTHORS: PaperAuthor[] = [
 export const PAPERS: Record<Lang, PapersPage> = {
   es: {
     meta: {
-      title: 'Papers — Diego A',
+      title: 'Papers — Diego Anaya',
       description:
         'Preprints técnicos, artículos revisados por pares y documentos de investigación de protocolo en industria con código y PDFs directos.',
     },
@@ -212,7 +212,7 @@ export const PAPERS: Record<Lang, PapersPage> = {
 
   en: {
     meta: {
-      title: 'Papers — Diego A',
+      title: 'Papers — Diego Anaya',
       description:
         'Technical preprints, peer-reviewed articles, and industry protocol research papers with reproducible code and direct PDFs.',
     },

@@ -38,7 +38,7 @@ interface Project {
   /** Intrinsic size, so the page reserves the space before the image loads. */
   image: { src: string; width: number; height: number } | null;
   link: string;
-  /** A second, older home for the same work, shown after the main link. */
+  /** A second home or live demo for the same work, shown after the main link. */
   archive?: string;
 }
 
@@ -96,17 +96,17 @@ const PUBLICATIONS = [
   {
     ref: '[4]',
     citation:
-      'Diego A et al. "ADR-47: The Case Against PACT xUSD Launch." xBacked DAO, 2022.',
+      'Diego Anaya et al. "ADR-47: The Case Against PACT xUSD Launch." xBacked DAO, 2022.',
     href: '/blog/adr47/',
   },
   {
     ref: '[5]',
-    citation: 'Diego A et al. "ADR-46: Vault Looping." xBacked DAO, 2022.',
+    citation: 'Diego Anaya et al. "ADR-46: Vault Looping." xBacked DAO, 2022.',
     href: '/blog/adr46/',
   },
   {
     ref: '[6]',
-    citation: 'Diego A et al. "xBacked Litepaper v2.0." xBacked DAO, 2022.',
+    citation: 'Diego Anaya et al. "xBacked Litepaper v2.0." xBacked DAO, 2022.',
     href: '/blog/xbacked-litepaper/',
   },
 ];
@@ -114,11 +114,11 @@ const PUBLICATIONS = [
 export const CV: Record<Lang, CV> = {
   en: {
     meta: {
-      title: 'CV — Diego A',
+      title: 'CV — Diego Anaya',
       description:
-        'CV of Diego A: software engineer and business owner. Experience, open source, publications, education and skills.',
+        'CV of Diego Anaya: AI systems and software engineering inside businesses. Experience, open source, publications, education, and skills.',
     },
-    role: 'Software engineer and business owner',
+    role: 'AI systems and software engineering inside businesses',
     headings: {
       about: 'Summary',
       experience: 'Experience',
@@ -130,17 +130,51 @@ export const CV: Record<Lang, CV> = {
       skills: 'Technical competencies',
     },
     about:
-      'Software engineer with 5+ years building production systems: at Oracle Cloud, as a remote contractor for US teams, and now for my own companies. Python, TypeScript and SQL; REST APIs, data pipelines, cloud infrastructure and LLM integration. Completing an M.S. in Computer Science at CU Boulder. I take on projects as an independent contractor.',
+      'Software engineer and AI systems builder with 7 years in production engineering (Oracle Cloud, US healthcare platforms, DeFi protocols, and clinical genomics) alongside operating my own companies. I work as a forward-deployed engineer: I sit with the people running the operation, build agents, integrations, and custom software on top of the tools they already use, and stay until it works. Co-founder of Mundo Cognitivo, CTO of CAM Grupo, broker at Century 21 CAM Grupo, and Vice President of AI at CANACO SERVYTUR Puerto Vallarta. Completing an M.S. in Computer Science at CU Boulder.',
     experience: [
       {
-        years: '2024 – present',
-        title: 'Owner and technology lead',
+        years: 'Nov 2026 – present',
+        title: 'Vice President of Artificial Intelligence',
+        org: 'CANACO SERVYTUR Puerto Vallarta',
+        bullets: [
+          'Building the chamber’s operating system: member registry, prospect CRM, card, OXXO and SPEI payments, invoicing, and a WhatsApp agent.',
+          'Shipped canacopv.org with 159 pages, a directory of 136 member businesses, events, and a blog.',
+          'Produced over a thousand pages of analysis, including the chamber’s 347-page institutional book and the growth plan to reach 800 members.',
+          'Designed member programs (Vitrina, Pregúntale, and Pide) and a 159-file brand kit.',
+        ],
+      },
+      {
+        years: 'Jun 2026 – present',
+        title: 'Co-founder',
+        org: 'Mundo Cognitivo',
+        bullets: [
+          'AI, integration, and custom software firm building inside each client’s operation.',
+          'For a restaurant brand with 178K followers and 7 locations: Soft Restaurant integration, nightly Meta Ads automation with per-location budget control, a page per location, and local SEO. In two locations daily clicks grew from 251 to 760 on lower spend.',
+          'For a real estate brokerage: website and a 48-tool connector to operate the business from Claude, plus CRM, alerts, and ad tracking.',
+          'Built a proposal engine that reads a prospect’s website and generates a tailored page with a demo assistant and value calculator (650+ proposals generated), plus Aprende, a 37-lesson Spanish course and final exam aligned with Claude Associate.',
+        ],
+      },
+      {
+        years: 'Aug 2025 – present',
+        title: 'Owner and broker',
         org: 'Century 21 CAM Grupo',
         bullets: [
-          'Built a contract-generation service for regulated (NOM-247) real estate documents with document templating and MCP servers over the Claude API; drafting went from days to under an hour.',
-          'Designed a market-intelligence dashboard over MLS transaction data (Python, pandas, PostgreSQL): cleaning pipelines, anomaly detection, and absorption by micro-market and price segment.',
-          'Run a private on-premise LLM inference stack (Apple Silicon, MLX, Tailscale) so confidential client data never leaves the firm’s network.',
-          'Build and maintain four production sites on Astro and Cloudflare, plus DNS, email and Airtable-based operations tracking.',
+          'Turned the brokerage into an agentic-first office with an in-house CRM, AI agents, and a WhatsApp concierge that qualifies leads, books visits, and calculates down payments and monthly installments.',
+          'Routed 9 email inboxes to Telegram in 12 to 18 seconds with owner assignment, an automatic reassignment clock, and daily 8:00 and 19:00 reports.',
+          'Built an in-house social media publisher (16 accounts across 5 brands) and software operating the franchise’s 21 Online portal (1,942 routes) without manual entry; the system is now offered to other brokerages.',
+          'Automated regulated (NOM-247) real estate contracts using document templates and MCP servers over the Claude API, cutting drafting from days to under an hour.',
+          'Run a private on-premise LLM inference server (Apple Silicon, MLX, Tailscale) and an MLS market-intelligence pipeline (Python, pandas, PostgreSQL) so confidential client data never leaves the firm’s network.',
+        ],
+      },
+      {
+        years: '2020 – present',
+        title: 'Chief Technology Officer (CTO)',
+        org: 'CAM Grupo',
+        bullets: [
+          'Technology architecture for a real estate developer in Riviera Nayarit and Bahía de Banderas.',
+          'Floor-plan-accurate render factory: 3D models built directly from CAD drawings with Blender and AI to centimeter precision, saving hundreds of thousands of pesos in outsourced rendering.',
+          'Six production websites on Cloudflare (Del Lago, Cumbres de Mita, Kumo Living, Higuera Residence, Malawi, and camgrupo.com) with analytics, SEO, and an hourly form monitor.',
+          'Bilingual broker kits in two editions and an interactive 157-lot site plan for Cumbres de Mita: banners, brochures, reels, and websites compile from a single source with one command, with no monthly SaaS rent.',
         ],
       },
       {
@@ -150,7 +184,7 @@ export const CV: Record<Lang, CV> = {
         bullets: [
           'Decentracare: took over the MVP of a healthcare staffing platform and owned it for two years (React, Python/Flask, PostgreSQL, AWS); the network grew to 350+ clinicians.',
           'ADHD Online: built and maintained the core assessment flow and patient dashboard in Vue.js, and fixed long-standing production bugs.',
-          'Worked fully async with a US team: scoped tickets, shipped weekly, owned deploys and production support.',
+          'Worked async with a US team across a multi-year engagement: scoped tickets, shipped weekly, owned deploys and production support.',
         ],
       },
       {
@@ -168,6 +202,7 @@ export const CV: Record<Lang, CV> = {
         title: 'Software developer II',
         org: 'Oracle — Big Data Service (OCI)',
         bullets: [
+          'Automated reimaging validation for the Oracle Big Data Appliance across all supported server hardware, cutting each release’s validation cycle from 1–2 weeks of manual installs to about 2 days, unattended.',
           'Built OCI image pipelines to migrate on-premise Big Data applications to the cloud (Python REST services, Docker, TeamCity, Artifactory).',
           'Global on-call rotation for Severity-1 incidents; root-cause analysis on enterprise production outages.',
         ],
@@ -183,30 +218,53 @@ export const CV: Record<Lang, CV> = {
     ],
     projects: [
       {
+        title: 'Hurwitz-4D KV-Cache',
+        description:
+          'Zero-calibration, byte-exact 2.500 bits/element (6.40× vs. FP16) physical KV-cache compression using the 4D Hurwitz quaternion lattice and Walsh-Hadamard mixing. Audited across four real LLMs with 167 formal tests and a live Hugging Face space.',
+        image: null,
+        link: 'https://github.com/redcpp/hurwitz-kv-chargedbits',
+        archive: 'https://huggingface.co/spaces/redcpp/hurwitz-kv-chargedbits',
+      },
+      {
+        title: 'SymPy H₀ Algorithms',
+        description:
+          'Audited symbolic and number-theoretic algorithms verified against SymPy 1.14.0: Miller–Bach primality, Tonelli–Shanks, factorization-free modular roots, and a two-tier Grothendieck–Katz p-curvature oracle, backed by 94 Hypothesis tests and four upstream SymPy pull requests.',
+        image: null,
+        link: 'https://github.com/redcpp/sympy-h0',
+      },
+      {
         title: 'VCF/Plotein',
         description:
-          'Clinical genomics web app for visualizing and prioritizing exome VCF variants on protein structures. Published in Bioinformatics (Oxford Academic, 2019). Co-authored with researchers from UNAM and Cambridge.',
+          'Clinical genomics web app for visualizing and prioritizing exome VCF variants on protein structures, published in Bioinformatics (Oxford Academic, 2019) with UNAM and Cambridge. Modernized in 2026 to Vue 3, Vite, Pinia, D3 v7, and client-side Web Worker streaming so patient data never leaves the browser.',
         image: { src: '/img/vcfplotein.webp', width: 3000, height: 2200 },
         link: 'https://github.com/redcpp/vcfplotein',
       },
       {
-        title: 'Nepohualtzintzin',
+        title: 'Universidades México',
         description:
-          'Interactive web recreation of the Nepohualtzintzin, the pre-Hispanic Mesoamerican base-20 abacus. Vue 2 + Vuex with animated bead toggles.',
-        image: { src: '/img/nepohualtzintzin.webp', width: 1440, height: 900 },
-        link: 'https://github.com/redcpp/nepohualtzintzin',
+          'Vocational directory consolidating official Mexican Ministry of Education (SEP) records. Rebuilt in 2026 as a zero-operating-cost static Nuxt 3 site on Cloudflare’s edge covering 3,467 universities and 27,798 programs across ~22,000 indexable pages, with instant typo-tolerant search and a 73 KB map.',
+        image: null,
+        link: 'https://github.com/redcpp/universidades-nuxt',
+        archive: 'https://universidades-mexico.pages.dev',
+      },
+      {
+        title: 'Algorand-IPFS',
+        description:
+          'Client-side AES-256 encrypted file sharing backed by IPFS storage and an immutable per-account Algorand index. Featured on the Algorand Developer Portal, my most-starred public repository, and modernized in 2026 after upstream API sunsets.',
+        image: null,
+        link: 'https://github.com/redcpp/algorand-ipfs-js',
       },
       {
         title: 'Algorand Vue RT',
         description:
-          'Real-time generative visualization of the Algorand TestNet — every confirmed block rendered as a colored square on a p5.js canvas. Vue 2 + algosdk.',
+          'Real-time generative visualization of the Algorand TestNet: every confirmed block rendered as a colored square on a p5.js canvas. Vue 2 + algosdk.',
         image: { src: '/img/algorand-vue-rt.webp', width: 2880, height: 1800 },
         link: 'https://github.com/redcpp/algorand-vue-rt',
       },
       {
         title: 'Competitive Programming',
         description:
-          'I compete in LeetCode’s weekly contests: a contest rating of 1,733, in the top 12%, with 276 problems solved. Before that, from 2015 to 2018, 900+ solutions in C++ and Python for Codeforces, ACM-ICPC and Project Euler, archived on GitHub.',
+          'Weekly LeetCode contests (1,733 rating, top 12%) and 900+ archived C++ and Python solutions from 2015 to 2018 for Codeforces, ACM-ICPC, and Project Euler.',
         image: null,
         link: LEETCODE,
         archive: 'https://github.com/redcpp/Competitive-Programming',
@@ -234,10 +292,14 @@ export const CV: Record<Lang, CV> = {
         text: '2022 — Credential of Readiness (CORe), Harvard Business School Online: Business Analytics, Economics for Managers, Financial Accounting',
         href: HBS_CORE,
       },
+      { text: 'Toptal — Vetted top 3% software engineering network' },
       { text: '2018 — ACM-ICPC Regional Finalist, Mexico & Central America' },
       { text: '2017 — ACM-ICPC Honorable Mention, Mexico & Central America' },
     ],
     sport: [
+      {
+        text: '2026 — GFNY Cozumel finisher (154 km, two laps of the island)',
+      },
       {
         // No link: ZwiftPower shows profiles only to signed-in users.
         text: '2026 — Zwift cycling races, category C: a podium (2nd place) and six top-10 finishes',
@@ -248,20 +310,26 @@ export const CV: Record<Lang, CV> = {
       },
     ],
     skills: [
-      { title: 'Languages', items: 'Python, TypeScript / JavaScript, SQL, C++' },
+      {
+        title: 'AI & Agents',
+        items:
+          'Claude & OpenAI APIs, MCP servers, operational agents (WhatsApp, Telegram, CRM), local inference (Apple Silicon, MLX, Tailscale), document automation',
+      },
+      { title: 'Languages', items: 'Python, TypeScript / JavaScript, SQL, C++, Swift' },
       {
         title: 'Backend & Data',
-        items: 'Flask, Django, Node.js, REST API design, PostgreSQL, pandas, data pipelines, ETL',
+        items:
+          'Flask, Django, Node.js, Cloudflare Workers & D1, REST API design, PostgreSQL, pandas, data pipelines, ETL',
       },
-      { title: 'Frontend', items: 'React, Next.js, Vue.js, Astro' },
+      { title: 'Frontend & Web', items: 'Astro, React, Next.js, Vue.js, Nuxt, Tailwind CSS' },
       {
         title: 'Cloud & Infra',
         items:
-          'AWS (EC2, S3, Lambda, RDS, ECS, CloudFront), Oracle Cloud (OCI), Cloudflare, Docker, Linux, Git, CI/CD',
+          'Cloudflare (Pages, Workers, R2, DNS), AWS (EC2, S3, Lambda, RDS), Oracle Cloud (OCI), Docker, Linux, Git, CI/CD',
       },
       {
-        title: 'LLM Integration',
-        items: 'Claude / OpenAI APIs, MCP servers, local inference (MLX), document automation',
+        title: 'Integrations & Systems',
+        items: 'Soft Restaurant, Meta Ads, 21 Online, Airtable, Stripe, CAD-to-Blender automation',
       },
     ],
     spokenLanguages: 'Languages: Spanish (native), English (fluent), Italian.',
@@ -269,11 +337,11 @@ export const CV: Record<Lang, CV> = {
 
   es: {
     meta: {
-      title: 'CV — Diego A',
+      title: 'CV — Diego Anaya',
       description:
-        'CV de Diego A: ingeniero de software y empresario. Experiencia, código abierto, publicaciones, formación y competencias.',
+        'CV de Diego Anaya: ingeniería de IA y software dentro de negocios. Experiencia, código abierto, publicaciones, formación y competencias.',
     },
-    role: 'Ingeniero de software y empresario',
+    role: 'Ingeniería de IA y sistemas dentro de negocios',
     headings: {
       about: 'Resumen',
       experience: 'Experiencia',
@@ -285,17 +353,51 @@ export const CV: Record<Lang, CV> = {
       skills: 'Competencias técnicas',
     },
     about:
-      'Ingeniero de software con más de 5 años construyendo sistemas en producción: en Oracle Cloud, como contratista remoto para equipos de Estados Unidos y ahora para mis propias empresas. Python, TypeScript y SQL; APIs REST, pipelines de datos, infraestructura en la nube e integración de LLM. Curso la maestría en Ciencias de la Computación en CU Boulder. Acepto proyectos como contratista independiente.',
+      'Ingeniero de software y constructor de sistemas de inteligencia artificial con 7 años en ingeniería de producción (Oracle Cloud, plataformas de salud en Estados Unidos, protocolos DeFi y genómica clínica) junto con la operación de mis propias empresas. Trabajo como ingeniero en campo: me siento con el equipo que ejecuta la operación, construyo agentes, integraciones y software a la medida sobre las herramientas que ya usan y me quedo hasta que funciona. Cofundador de Mundo Cognitivo, CTO de CAM Grupo, broker de Century 21 CAM Grupo y Vicepresidente de IA en CANACO SERVYTUR Puerto Vallarta. Curso la maestría en Ciencias de la Computación en CU Boulder.',
     experience: [
       {
-        years: '2024 – actualidad',
-        title: 'Dueño y líder de tecnología',
+        years: 'Nov 2026 – actualidad',
+        title: 'Vicepresidente de Inteligencia Artificial',
+        org: 'CANACO SERVYTUR Puerto Vallarta',
+        bullets: [
+          'Construyo el sistema operativo de la cámara: padrón de afiliados, CRM de prospectos, cobro con tarjeta, OXXO y SPEI, facturación y un agente de WhatsApp.',
+          'Lancé canacopv.org con 159 páginas, directorio de 136 negocios afiliados, eventos y blog.',
+          'Elaboré más de mil páginas de análisis, incluido el libro institucional de 347 páginas con el plan para crecer a 800 afiliados.',
+          'Diseñé los programas para afiliados (Vitrina, Pregúntale y Pide) y un kit de marca de 159 archivos.',
+        ],
+      },
+      {
+        years: 'Jun 2026 – actualidad',
+        title: 'Cofundador',
+        org: 'Mundo Cognitivo',
+        bullets: [
+          'Firma de IA, integración y software a la medida que construye dentro de la operación de cada cliente.',
+          'Para una marca de restaurantes con 178 mil seguidores y 7 sucursales: integración con Soft Restaurant, automatización nocturna de Meta Ads con control de presupuesto por sucursal, una página por sucursal y SEO local. En dos sucursales los clics diarios pasaron de 251 a 760 con menos gasto.',
+          'Para una agencia inmobiliaria: sitio web y un conector de 48 herramientas para operar el negocio desde Claude, más CRM, alertas y medición de anuncios.',
+          'Motor de propuestas que lee el sitio del prospecto y arma una página a la medida con asistente de demostración y calculadora de valor (+650 propuestas generadas), además de Aprende, un curso de 37 lecciones y examen final en español alineado a Claude Associate.',
+        ],
+      },
+      {
+        years: 'Ago 2025 – actualidad',
+        title: 'Dueño y broker',
         org: 'Century 21 CAM Grupo',
         bullets: [
-          'Construí un servicio que genera contratos inmobiliarios regulados (NOM-247) con plantillas de documentos y servidores MCP sobre la API de Claude; la redacción pasó de días a menos de una hora.',
-          'Diseñé un tablero de inteligencia de mercado sobre transacciones de la MLS (Python, pandas, PostgreSQL): pipelines de limpieza, detección de anomalías y absorción por micromercado y segmento de precio.',
-          'Opero un stack privado de inferencia de LLM on-premise (Apple Silicon, MLX, Tailscale) para que los datos confidenciales de los clientes nunca salgan de la red de la empresa.',
-          'Construyo y mantengo cuatro sitios en producción con Astro y Cloudflare, además del DNS, el correo y el seguimiento de operaciones en Airtable.',
+          'Convertí la agencia en una oficina «agentic first» con CRM propio, agentes de IA y un concierge de WhatsApp que califica prospectos, agenda visitas y calcula enganche y mensualidades.',
+          'Enruté los correos de 9 buzones a Telegram en 12 a 18 segundos con dueño, reloj de reasignación automática y reportes diarios a las 8:00 y 19:00.',
+          'Construí un publicador propio de redes (16 cuentas en 5 marcas) y software que opera el portal 21 Online de la franquicia (1,942 rutas) sin captura manual; el sistema ya se ofrece a otras inmobiliarias.',
+          'Automaticé contratos inmobiliarios regulados (NOM-247) con plantillas y servidores MCP sobre la API de Claude, reduciendo la redacción de días a menos de una hora.',
+          'Opero un servidor privado de inferencia de LLM on-premise (Apple Silicon, MLX, Tailscale) y un tablero de inteligencia de mercado sobre transacciones MLS (Python, pandas, PostgreSQL) para que los datos confidenciales nunca salgan de la red interna.',
+        ],
+      },
+      {
+        years: '2020 – actualidad',
+        title: 'Director de Tecnología (CTO)',
+        org: 'CAM Grupo',
+        bullets: [
+          'Arquitectura tecnológica para una desarrolladora inmobiliaria en Riviera Nayarit y Bahía de Banderas.',
+          'Fábrica de renders fieles al plano: modelos 3D levantados directo del CAD con Blender e IA y precisión de centímetros, ahorrando cientos de miles de pesos en render externo.',
+          'Seis sitios en producción sobre Cloudflare (Del Lago, Cumbres de Mita, Kumo Living, Higuera Residence, Malawi y camgrupo.com) con analítica, SEO y un monitor que prueba cada formulario cada hora.',
+          'Kits para agencias en dos ediciones y dos idiomas y plano interactivo de 157 lotes en Cumbres de Mita: lona, brochure, reels y sitio salen de una sola fuente y se regeneran con un comando, sin rentas mensuales.',
         ],
       },
       {
@@ -305,7 +407,7 @@ export const CV: Record<Lang, CV> = {
         bullets: [
           'Decentracare: tomé el MVP de una plataforma de contratación de personal de salud y fui responsable de ella durante dos años (React, Python/Flask, PostgreSQL, AWS); la red creció a más de 350 clínicos.',
           'ADHD Online: construí y mantuve el flujo principal de evaluación y el panel del paciente en Vue.js, y corregí errores de producción que llevaban tiempo abiertos.',
-          'Trabajé de forma totalmente asíncrona con un equipo en Estados Unidos: definía el alcance de los tickets, entregaba cada semana y me encargaba de los despliegues y del soporte en producción.',
+          'Trabajé de forma asíncrona con un equipo en Estados Unidos durante varios años: definía el alcance de los tickets, entregaba cada semana y me encargaba de los despliegues y el soporte en producción.',
         ],
       },
       {
@@ -323,6 +425,7 @@ export const CV: Record<Lang, CV> = {
         title: 'Desarrollador de software II',
         org: 'Oracle — Big Data Service (OCI)',
         bullets: [
+          'Automaticé la validación del reimaging de Oracle Big Data Appliance en todo el hardware soportado, reduciendo cada liberación de 1 a 2 semanas de instalaciones manuales a cerca de 2 días sin supervisión.',
           'Construí pipelines de imágenes de OCI para migrar a la nube aplicaciones de Big Data on-premise (servicios REST en Python, Docker, TeamCity, Artifactory).',
           'Guardias en la rotación global para incidentes de severidad 1; análisis de causa raíz de caídas en producción de clientes empresariales.',
         ],
@@ -338,18 +441,41 @@ export const CV: Record<Lang, CV> = {
     ],
     projects: [
       {
+        title: 'Hurwitz-4D KV-Cache',
+        description:
+          'Compresión física exacta de caché KV a 2.500 bits por elemento (6.40× frente a FP16, cero calibración) con el retículo de cuaterniones de Hurwitz en 4D y rotación Walsh-Hadamard. Auditada en cuatro LLMs reales con 167 pruebas formales y demo en Hugging Face.',
+        image: null,
+        link: 'https://github.com/redcpp/hurwitz-kv-chargedbits',
+        archive: 'https://huggingface.co/spaces/redcpp/hurwitz-kv-chargedbits',
+      },
+      {
+        title: 'SymPy H₀ Algorithms',
+        description:
+          'Algoritmos simbólicos y de teoría de números verificados contra SymPy 1.14.0: primalidad Miller–Bach, Tonelli–Shanks, raíces modulares sin factorizar p − 1 y un oráculo de p-curvatura de Grothendieck–Katz en dos niveles, con 94 pruebas en Hypothesis y cuatro pull requests enviados a SymPy.',
+        image: null,
+        link: 'https://github.com/redcpp/sympy-h0',
+      },
+      {
         title: 'VCF/Plotein',
         description:
-          'Aplicación web de genómica clínica para visualizar y priorizar variantes de archivos VCF de exoma sobre estructuras de proteínas. Publicada en Bioinformatics (Oxford Academic, 2019), en coautoría con investigadores de la UNAM y Cambridge.',
+          'Aplicación web de genómica clínica para visualizar y priorizar variantes de archivos VCF de exoma sobre estructuras de proteínas, publicada en Bioinformatics (Oxford Academic, 2019) con la UNAM y Cambridge. Modernizada en 2026 a Vue 3, Vite, Pinia, D3 v7 y Web Workers en el navegador para resguardar los datos clínicos.',
         image: { src: '/img/vcfplotein.webp', width: 3000, height: 2200 },
         link: 'https://github.com/redcpp/vcfplotein',
       },
       {
-        title: 'Nepohualtzintzin',
+        title: 'Universidades México',
         description:
-          'Recreación web interactiva del Nepohualtzintzin, el ábaco mesoamericano prehispánico de base 20. Vue 2 + Vuex, con cuentas que se activan con animación.',
-        image: { src: '/img/nepohualtzintzin.webp', width: 1440, height: 900 },
-        link: 'https://github.com/redcpp/nepohualtzintzin',
+          'Directorio vocacional que reúne los registros oficiales de la SEP. Reconstruido en 2026 en Nuxt 3 sobre Cloudflare con costo operativo cero: 3,467 universidades, 27,798 programas y cerca de 22,000 páginas indexables, búsqueda tolerante a errores y un mapa de 73 KB.',
+        image: null,
+        link: 'https://github.com/redcpp/universidades-nuxt',
+        archive: 'https://universidades-mexico.pages.dev',
+      },
+      {
+        title: 'Algorand-IPFS',
+        description:
+          'Compartición de archivos cifrados con AES-256 en el dispositivo del usuario, almacenamiento en IPFS e índice inmutable por cuenta en Algorand. Destacado en el Algorand Developer Portal, mi repositorio más estrellado y modernizado en 2026.',
+        image: null,
+        link: 'https://github.com/redcpp/algorand-ipfs-js',
       },
       {
         title: 'Algorand Vue RT',
@@ -361,7 +487,7 @@ export const CV: Record<Lang, CV> = {
       {
         title: 'Programación competitiva',
         description:
-          'Compito en los concursos semanales de LeetCode: rating de 1,733, dentro del 12% superior, con 276 problemas resueltos. Antes, de 2015 a 2018, más de 900 soluciones en C++ y Python para Codeforces, ACM-ICPC y Project Euler, archivadas en GitHub.',
+          'Concursos semanales en LeetCode (rating 1,733, 12% superior) y más de 900 soluciones en C++ y Python de 2015 a 2018 para Codeforces, ACM-ICPC y Project Euler archivadas en GitHub.',
         image: null,
         link: LEETCODE,
         archive: 'https://github.com/redcpp/Competitive-Programming',
@@ -389,10 +515,14 @@ export const CV: Record<Lang, CV> = {
         text: '2022 — Credential of Readiness (CORe), Harvard Business School Online: Business Analytics, Economics for Managers y Financial Accounting',
         href: HBS_CORE,
       },
+      { text: 'Toptal — Red evaluada del 3% superior de ingenieros de software' },
       { text: '2018 — Finalista regional del ACM-ICPC, México y Centroamérica' },
       { text: '2017 — Mención honorífica en el ACM-ICPC, México y Centroamérica' },
     ],
     sport: [
+      {
+        text: '2026 — Finisher de GFNY Cozumel (154 km, dos vueltas a la isla)',
+      },
       {
         // Sin enlace: ZwiftPower solo muestra perfiles con sesión iniciada.
         text: '2026 — Carreras de ciclismo en Zwift, categoría C: un podio (2.º lugar) y seis top 10',
@@ -403,22 +533,26 @@ export const CV: Record<Lang, CV> = {
       },
     ],
     skills: [
-      { title: 'Lenguajes', items: 'Python, TypeScript / JavaScript, SQL, C++' },
+      {
+        title: 'IA y agentes',
+        items:
+          'APIs de Claude y OpenAI, servidores MCP, agentes operativos (WhatsApp, Telegram, CRM), inferencia local (Apple Silicon, MLX, Tailscale), automatización documental',
+      },
+      { title: 'Lenguajes', items: 'Python, TypeScript / JavaScript, SQL, C++, Swift' },
       {
         title: 'Backend y datos',
         items:
-          'Flask, Django, Node.js, diseño de APIs REST, PostgreSQL, pandas, pipelines de datos, ETL',
+          'Flask, Django, Node.js, Cloudflare Workers y D1, diseño de APIs REST, PostgreSQL, pandas, pipelines de datos, ETL',
       },
-      { title: 'Frontend', items: 'React, Next.js, Vue.js, Astro' },
+      { title: 'Frontend y web', items: 'Astro, React, Next.js, Vue.js, Nuxt, Tailwind CSS' },
       {
         title: 'Nube e infraestructura',
         items:
-          'AWS (EC2, S3, Lambda, RDS, ECS, CloudFront), Oracle Cloud (OCI), Cloudflare, Docker, Linux, Git, CI/CD',
+          'Cloudflare (Pages, Workers, R2, DNS), AWS (EC2, S3, Lambda, RDS), Oracle Cloud (OCI), Docker, Linux, Git, CI/CD',
       },
       {
-        title: 'Integración de LLM',
-        items:
-          'APIs de Claude y OpenAI, servidores MCP, inferencia local (MLX), automatización de documentos',
+        title: 'Integraciones y sistemas',
+        items: 'Soft Restaurant, Meta Ads, 21 Online, Airtable, Stripe, automatización CAD a Blender',
       },
     ],
     spokenLanguages: 'Idiomas: español (nativo), inglés (fluido), italiano.',

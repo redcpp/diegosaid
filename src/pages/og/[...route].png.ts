@@ -39,7 +39,7 @@ const SERIF = 'Source Serif 4';
 const MONO = 'IBM Plex Mono';
 const SITE = 'diegosaid.com';
 /** The brand. */
-const AUTHOR = 'Diego A';
+const AUTHOR = 'Diego Anaya';
 
 interface Card {
   title: string;
@@ -57,14 +57,14 @@ interface Card {
 
 const HOME_CARD: Record<Lang, Pick<Card, 'kicker' | 'subtitle'>> = {
   es: {
-    kicker: 'Ingeniero de software y empresario',
+    kicker: 'IA y sistemas dentro de negocios',
     subtitle:
-      'Escribo sobre lo que aprendo construyendo sistemas, dirigiendo empresas y entrenando para competir.',
+      'Construyo agentes de IA, integraciones y software a la medida para negocios reales. Ensayos, investigación aplicada y notas de campo.',
   },
   en: {
-    kicker: 'Software engineer and business owner',
+    kicker: 'AI & systems inside businesses',
     subtitle:
-      'I write about what I learn building systems, running companies, and training to race.',
+      'I build AI agents, integrations, and custom software inside real businesses. Essays, applied research, and field notes.',
   },
 };
 
@@ -72,12 +72,12 @@ const CV_CARD: Record<Lang, Pick<Card, 'kicker' | 'subtitle'>> = {
   es: {
     kicker: 'CV',
     subtitle:
-      'Oracle Cloud, contratista para equipos de Estados Unidos, DeFi en Algorand, genómica clínica y mis propias empresas.',
+      'Mundo Cognitivo, CAM Grupo, Century 21 CAM Grupo, CANACO Vallarta, Oracle Cloud, DeFi en Algorand y genómica clínica.',
   },
   en: {
     kicker: 'CV',
     subtitle:
-      'Oracle Cloud, contracting for US teams, DeFi on Algorand, clinical genomics, and my own companies.',
+      'Mundo Cognitivo, CAM Grupo, Century 21 CAM Grupo, CANACO Vallarta, Oracle Cloud, DeFi on Algorand, and clinical genomics.',
   },
 };
 

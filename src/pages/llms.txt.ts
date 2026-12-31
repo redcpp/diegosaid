@@ -20,15 +20,17 @@ const SECTION: Record<Lang, string> = {
 };
 
 export const GET: APIRoute = async () => {
-  const { tagline, now } = HOME.es;
+  const { tagline, nowIntro, now } = HOME.es;
   const lines = [
-    '# Diego A',
+    '# Diego Anaya',
     '',
-    `> ${HOME.en.tagline} Diego A, Mexico. The site is in Spanish first, with every page translated to English under /en/.`,
+    `> ${HOME.en.tagline} Diego Anaya, Mexico. The site is in Spanish first, with every page translated to English under /en/.`,
     '',
     tagline,
     '',
     '## Ahora (now)',
+    '',
+    nowIntro,
     '',
     ...now.map((item) => `- ${item}`),
     '',
@@ -64,7 +66,7 @@ export const GET: APIRoute = async () => {
     `- Email: ${EMAIL}`,
     ...PROFILES.map(({ name, url }) => `- ${name}: ${url}`),
     `- Ironman 70.3 results: ${IRONMAN}`,
-    '- Available for projects as an independent contractor.',
+    '- Open to AI integration and custom software projects for businesses (Mundo Cognitivo), as well as research and technical collaborations.',
     '',
   );
 

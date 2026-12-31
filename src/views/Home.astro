@@ -33,7 +33,7 @@ const more =
 >
   <div class="max-w-[680px] mx-auto px-6 pt-12 pb-16 lg:pt-20">
     <header>
-      <h1 class="text-[34px] lg:text-[40px] font-bold tracking-tight leading-tight">Diego A</h1>
+      <h1 class="text-[34px] lg:text-[40px] font-bold tracking-tight leading-tight">Diego Anaya</h1>
       <p class="mt-4 text-[19px] leading-[1.6] text-ink/85">{home.tagline}</p>
       {/* One per line on a phone, a dotted row from sm up (see .credentials). */}
       <ul class="credentials mt-5 font-mono text-[13px]">
@@ -61,6 +61,7 @@ const more =
         <h2 id="now" class={heading}>{home.headings.now}</h2>
         <span class="font-mono text-[13px] text-muted">{home.nowUpdated}</span>
       </div>
+      <p class="mt-4 text-[17px] leading-[1.7] text-ink/85">{home.nowIntro}</p>
       <ul class="mt-5 space-y-3 list-disc pl-5 marker:text-accent">
         {home.now.map((item) => <li class="text-[17px] leading-[1.65]">{item}</li>)}
       </ul>
@@ -91,7 +92,10 @@ const more =
     <section class={group} aria-labelledby="work">
       <h2 id="work" class={heading}>{home.headings.work}</h2>
       <p class="mt-4 text-[17px] leading-[1.7]">{home.work}</p>
-      <a href={localizePath('/cv/', lang)} class={`${more} mt-3`}>{home.workLink}</a>
+      <div class="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2">
+        <a href={localizePath('/cv/', lang)} class={more}>{home.workLink}</a>
+        <a href={localizePath('/papers/', lang)} class={more}>{home.papersLink}</a>
+      </div>
     </section>
 
     <div class={group}>
